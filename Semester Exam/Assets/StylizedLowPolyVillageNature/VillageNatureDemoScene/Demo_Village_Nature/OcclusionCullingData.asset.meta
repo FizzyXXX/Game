@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 2d612366cb254f540a8aa62186bb5c61
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 36300000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 428444
+  packageName: Stylized Low Poly Village & Nature
+  packageVersion: 1.0.0
+  assetPath: Assets/StylizedLowPolyVillageNature/VillageNatureDemoScene/Demo_Village_Nature/OcclusionCullingData.asset
+  uploadId: 1055060

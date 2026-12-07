@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: 8889eb8f723e7ca49ae71ecebd0dfd5c
+ScriptedImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 2
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 11500000, guid: 60072b568d64c40a485e0fc55012dc9f, type: 3}
+AssetOrigin:
+  serializedVersion: 1
+  productId: 428444
+  packageName: Stylized Low Poly Village & Nature
+  packageVersion: 1.0.0
+  assetPath: Assets/StylizedLowPolyVillageNature/Shared/Materials/Water/Movement.shadersubgraph
+  uploadId: 1055060
