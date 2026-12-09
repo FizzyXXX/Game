@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: 8d8bdd52d0089274192ef3243185933f
+ScriptedImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 2
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 11500000, guid: 625f186215c104763be7675aa2d941aa, type: 3}
+AssetOrigin:
+  serializedVersion: 1
+  productId: 428444
+  packageName: Stylized Low Poly Village & Nature
+  packageVersion: 1.0.0
+  assetPath: Assets/StylizedLowPolyVillageNature/Shared/Materials/Fire/SH_Fire_Additive.shadergraph
+  uploadId: 1055060

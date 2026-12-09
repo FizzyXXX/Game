@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 087ffc1dcf32b3546bcfef2ffa80ca83
+ShaderImporter:
+  externalObjects: {}
+  defaultTextures: []
+  nonModifiableTextures: []
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 428444
+  packageName: Stylized Low Poly Village & Nature
+  packageVersion: 1.0.0
+  assetPath: Assets/StylizedLowPolyVillageNature/Shared/Materials/Boundary/SH_StylizedBoundaryFog.shader
+  uploadId: 1055060
