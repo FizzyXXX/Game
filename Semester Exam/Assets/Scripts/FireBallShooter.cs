@@ -1,14 +1,14 @@
+
 using UnityEngine;
 using UnityEngine.InputSystem;
+using RealSpellsDemo;
 
 public class FireballShooter : MonoBehaviour
 {
     public Camera playerCamera;
-    public GameObject fireballPrefab;
+    public SpellCaster spellCaster;
 
-    public float fireballSpeed = 20f;
     public float fireRate = 0.5f;
-    public float spawnDistance = 1f;
 
     private float nextFireTime;
 
@@ -25,7 +25,7 @@ public class FireballShooter : MonoBehaviour
 
     void ShootFireball()
     {
-        if (playerCamera == null || fireballPrefab == null)
+        if (playerCamera == null || spellCaster == null)
             return;
 
         Ray ray = playerCamera.ViewportPointToRay(
@@ -39,23 +39,6 @@ public class FireballShooter : MonoBehaviour
             targetPoint = hit.point;
         }
 
-        Vector3 direction =
-            (targetPoint - playerCamera.transform.position).normalized;
-
-        Vector3 spawnPosition =
-            playerCamera.transform.position + direction * spawnDistance;
-
-        GameObject fireball = Instantiate(
-            fireballPrefab,
-            spawnPosition,
-            Quaternion.LookRotation(direction)
-        );
-
-        Rigidbody rb = fireball.GetComponent<Rigidbody>();
-
-        if (rb != null)
-        {
-            rb.linearVelocity = direction * fireballSpeed;
-        }
+        spellCaster.CastAt(targetPoint);
     }
 }

@@ -1,4 +1,7 @@
 ﻿<Solution>
+  <Project Path="RealSpellsDemo.Runtime.csproj" />
+  <Project Path="RealSpellsDemo.Editor.csproj" />
   <Project Path="Assembly-CSharp.csproj" />
+  <Project Path="RealSpellsDemo.Demo.csproj" />
   <Project Path="Assembly-CSharp-Editor.csproj" />
 </Solution>
